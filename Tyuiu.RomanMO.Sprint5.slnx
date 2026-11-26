@@ -1,0 +1,42 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task0.V21.Lib/Tyuiu.RomanMO.Sprint5.Task0.V21.Lib.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task0.V21.Test/Tyuiu.RomanMO.Sprint5.Task0.V21.Test.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task0.V21/Tyuiu.RomanMO.Sprint5.Task0.V21.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task1.V21.Lib/Tyuiu.RomanMO.Sprint5.Task1.V21.Lib.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task1.V21.Test/Tyuiu.RomanMO.Sprint5.Task1.V21.Test.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task1.V21/Tyuiu.RomanMO.Sprint5.Task1.V21.csproj" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task2.V7.Lib/Tyuiu.RomanMO.Sprint5.Task2.V7.Lib.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task2.V7.Test/Tyuiu.RomanMO.Sprint5.Task2.V7.Test.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task2.V7/Tyuiu.RomanMO.Sprint5.Task2.V7.csproj" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task3.V7.Lib/Tyuiu.RomanMO.Sprint5.Task3.V7.Lib.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task3.V7.Test/Tyuiu.RomanMO.Sprint5.Task3.V7.Test.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task3.V7/Tyuiu.RomanMO.Sprint5.Task3.V7.csproj" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task4.V18.Lib/Tyuiu.RomanMO.Sprint5.Task4.V18.Lib.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task4.V18.Test/Tyuiu.RomanMO.Sprint5.Task4.V18.Test.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task4.V18/Tyuiu.RomanMO.Sprint5.Task4.V18.csproj" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task5.V10.Lib/Tyuiu.RomanMO.Sprint5.Task5.V10.Lib.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task5.V10.Test/Tyuiu.RomanMO.Sprint5.Task5.V10.Test.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task5.V10/Tyuiu.RomanMO.Sprint5.Task5.V10.csproj" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task6.V16.Lib/Tyuiu.RomanMO.Sprint5.Task6.V16.Lib.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task6.V16.Test/Tyuiu.RomanMO.Sprint5.Task6.V16.Test.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task6.V16/Tyuiu.RomanMO.Sprint5.Task6.V16.csproj" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task7.V6.Lib/Tyuiu.RomanMO.Sprint5.Task7.V6.Lib.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task7.V6.Test/Tyuiu.RomanMO.Sprint5.Task7.V6.Test.csproj" />
+    <Project Path="Tyuiu.RomanMO.Sprint5.Task7.V6/Tyuiu.RomanMO.Sprint5.Task7.V6.csproj" />
+  </Folder>
+</Solution>
